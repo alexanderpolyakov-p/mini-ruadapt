@@ -1,0 +1,11 @@
+{
+  "experiment": "baseline",
+  "eval_file": "eval_ru.parquet",
+  "n_docs": 20,
+  "char_limit": 1000,
+  "fertility": 5.4711,
+  "chars_per_token": 1.3446,
+  "tot_tokens": 17978,
+  "tot_words": 3286,
+  "tot_chars": 24174
+}

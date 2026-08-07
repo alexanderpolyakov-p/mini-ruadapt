@@ -1,0 +1,11 @@
+{
+  "experiment": "after_extend",
+  "eval_file": "eval_ru.parquet",
+  "n_docs": 20,
+  "char_limit": 1000,
+  "fertility": 2.6159,
+  "chars_per_token": 2.8122,
+  "tot_tokens": 8596,
+  "tot_words": 3286,
+  "tot_chars": 24174
+}
